@@ -36,7 +36,7 @@ The CRUD Employee app provides a user-friendly interface for managing employee d
 
 To run the project locally, follow these steps:
 
-1. Clone the repository: `git clone https://github.com/jonasmachados/crud-employee.git`
+1. Clone the repository: `git clone https://github.com/harsh7401/Employee-Management-System`
 2. Set up the back-end dependencies and run the Spring Boot application.
 3. Set up the front-end dependencies and start the React development server.
 4. Access the application in your browser at `http://localhost:3000`.
